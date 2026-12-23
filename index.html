@@ -19,7 +19,7 @@
   :root{
     --bg:#292929; --bg-2:#222; --line:rgba(255,255,255,.12); --slate:#606569;
     --muted:#a3a7aa; --text:#f4f4f2; --yellow:#fae12c; --gold:#eec201;
-    --radius:20px; --max:1120px;
+    --radius:12px; --max:1120px;
   }
   html{scroll-behavior:smooth}
   html,body{overflow-x:clip}
@@ -35,7 +35,7 @@
   :focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
 
   /* Buttons */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:14px;font-family:'Outfit',sans-serif;font-weight:700;font-size:1rem;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:8px;font-family:'Outfit',sans-serif;font-weight:700;font-size:1rem;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
   .btn-primary{background:var(--yellow);color:var(--bg)}
   .btn-primary:hover{background:#fff;transform:translateY(-2px)}
   .btn-ghost{border-color:var(--slate);color:var(--text);background:transparent}
@@ -43,20 +43,20 @@
 
   /* Header */
   header{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-  header.scrolled{background:rgba(34,34,34,.92);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+  header.scrolled{background:#232323;border-bottom-color:rgba(255,255,255,.16)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
   .brand{font-family:'Outfit',sans-serif;font-weight:900;font-size:1.4rem;color:var(--yellow);text-decoration:none;letter-spacing:.08em}
   .nav-links{display:flex;gap:28px;align-items:center;list-style:none}
   .nav-links a{text-decoration:none;color:var(--muted);font-weight:500}
   .nav-links a:hover{color:var(--text)}
   .nav-links .btn{color:var(--bg);min-height:40px;padding:8px 18px}
-  .menu-btn{display:none;background:none;border:1px solid var(--slate);color:var(--text);width:44px;height:44px;border-radius:12px;cursor:pointer;font-size:1.2rem}
+  .menu-btn{display:none;background:none;border:1px solid var(--slate);color:var(--text);width:44px;height:44px;border-radius:8px;cursor:pointer;font-size:1.2rem}
 
   /* Hero */
   .hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;position:relative;background:radial-gradient(circle at 50% 40%,#3a3a3a 0%,var(--bg) 70%)}
   .hero .wrap{text-align:center}
   .ufo-logo{display:flex;justify-content:center;gap:clamp(16px,5vw,60px);margin-bottom:40px}
-  .ufo-letter{font-family:'Outfit',sans-serif;font-weight:900;font-size:clamp(72px,14vw,190px);color:var(--yellow);line-height:.85;text-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .ufo-letter{font-family:'Outfit',sans-serif;font-weight:900;font-size:clamp(72px,14vw,190px);color:var(--yellow);line-height:.85;}
   .ufo-word{font-size:clamp(.7rem,1.4vw,1rem);letter-spacing:.4em;color:var(--muted);text-transform:uppercase;margin-top:10px}
   .hero h1{font-size:clamp(1.6rem,3.6vw,2.6rem);font-weight:700;max-width:760px;margin:0 auto 16px}
   .hero p{color:var(--muted);font-size:1.1rem;max-width:600px;margin:0 auto 32px}
@@ -80,7 +80,7 @@
   .pkg{display:flex;flex-direction:column;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:border-color .2s,transform .2s}
   .pkg:hover{border-color:var(--yellow);transform:translateY(-4px)}
   .pkg.featured{border-color:var(--yellow);background:rgba(250,225,44,.05)}
-  .tag{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--yellow);color:var(--bg);padding:4px 10px;border-radius:999px;margin-bottom:14px}
+  .tag{align-self:flex-start;font-size:.8rem;font-weight:700;color:var(--yellow);margin-bottom:10px}
   .pkg h3{font-size:1.3rem;margin-bottom:6px}
   .pkg .for{color:var(--muted);font-size:.92rem;margin-bottom:18px;min-height:44px}
   .price{font-family:'Outfit',sans-serif;font-weight:900;font-size:1.7rem;color:var(--yellow)}
@@ -108,15 +108,15 @@
   /* Contact */
   .contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:start}
   .direct{display:grid;gap:14px;margin-top:28px}
-  .direct a{display:flex;align-items:center;gap:14px;text-decoration:none;padding:16px 18px;border:1px solid var(--line);border-radius:16px;transition:border-color .2s}
+  .direct a{display:flex;align-items:center;gap:14px;text-decoration:none;padding:16px 18px;border:1px solid var(--line);border-radius:12px;transition:border-color .2s}
   .direct a:hover{border-color:var(--yellow)}
-  .direct .ico{width:40px;height:40px;border-radius:12px;background:var(--yellow);color:var(--bg);display:grid;place-items:center;font-weight:900;flex:none}
+  .direct .ico{width:40px;height:40px;border-radius:8px;background:var(--yellow);color:var(--bg);display:grid;place-items:center;font-weight:900;flex:none}
   .direct small{display:block;color:var(--muted);font-size:.82rem}
-  form{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:24px;padding:32px;display:grid;gap:18px}
+  form{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:32px;display:grid;gap:18px}
   .row-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
   label{display:block;font-weight:700;font-size:.92rem;margin-bottom:6px}
   label .opt{color:var(--muted);font-weight:400}
-  input,select,textarea{width:100%;background:rgba(0,0,0,.28);border:1px solid var(--slate);border-radius:12px;padding:13px 14px;color:var(--text);font-family:inherit;font-size:1rem;min-height:48px}
+  input,select,textarea{width:100%;background:rgba(0,0,0,.28);border:1px solid var(--slate);border-radius:8px;padding:13px 14px;color:var(--text);font-family:inherit;font-size:1rem;min-height:48px}
   select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--yellow) 50%),linear-gradient(135deg,var(--yellow) 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:40px}
   select option{background:var(--bg)}
   input:focus,select:focus,textarea:focus{border-color:var(--yellow);outline:none;box-shadow:0 0 0 3px rgba(250,225,44,.2)}
@@ -131,10 +131,10 @@
   .foot nav{display:flex;gap:20px;flex-wrap:wrap}
   .foot a{text-decoration:none}
   .foot a:hover{color:var(--yellow)}
-  .signal{display:inline-block;width:8px;height:8px;border-radius:50%;background:#00d27a;margin-right:8px;box-shadow:0 0 8px #00d27a}
+  
 
   /* WhatsApp float */
-  .wa{position:fixed;right:20px;bottom:20px;z-index:90;width:58px;height:58px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .2s}
+  .wa{position:fixed;right:20px;bottom:20px;z-index:90;width:58px;height:58px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.25);border:1px solid rgba(0,0,0,.2);transition:transform .2s}
   .wa:hover{transform:scale(1.08)}
   .wa svg{width:28px;height:28px}
 
@@ -151,7 +151,7 @@
     .nav-links.open{display:flex}
     .nav-links li a{display:block;padding:14px 0}
     .nav-links .btn{margin-top:8px}
-    header{background:rgba(34,34,34,.92)}
+    header{background:#232323}
     .grid-3,.work-grid,.grid-4,.steps,.row-2{grid-template-columns:1fr}
     .pkg .for{min-height:0}
     form{padding:22px}
@@ -188,10 +188,10 @@
   .work-cta p{color:var(--muted);max-width:640px}
   .work-cta strong{color:var(--text)}
 
-  .chip{display:inline-block;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.02em}
+  .chip{display:inline-block;font-size:.8rem;font-weight:700}
   .cs-in>.chip{align-self:flex-start}
-  .chip.real{background:var(--yellow);color:var(--bg)}
-  .chip.concept{border:1px dashed var(--muted);color:var(--muted)}
+  .chip.real{color:var(--yellow)}
+  .chip.concept{color:var(--muted)}
   .swipe{font-size:.85rem;color:var(--muted);margin-top:-2px}
   /* Stage compositions (desktop) */
   .st-kaya{background:radial-gradient(circle at 70% 30%,#f7efe4,#e8dccb)}
@@ -232,14 +232,14 @@
   canvas[data-3d]:active{cursor:grabbing}
 
   /* Gallery in dialog */
-  .gallery{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 22px;margin:8px -4px;border-radius:20px;background:#1a1a1a;align-items:center;scrollbar-width:thin}
+  .gallery{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 22px;margin:8px -4px;border-radius:12px;background:#1a1a1a;align-items:center;scrollbar-width:thin}
   .gallery .fit{scroll-snap-align:center}
   .cs[style*="#c4623f"] .gallery{background:linear-gradient(160deg,#f4ebdf,#e3d4c0)}
   .cs[style*="#3d7bff"] .gallery{background:linear-gradient(160deg,#16244d,#0a1330)}
   .cs[style*="#0f8b8d"] .gallery{background:linear-gradient(160deg,#dff3f1,#a9dcd9)}
   .cs[style*="#4338ca"] .gallery{background:linear-gradient(160deg,#efecff,#c9c2ff)}
   .cs-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:6px}
-  .cs-points div{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .cs-points div{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
   .cs-points b{color:var(--yellow);font-family:'Outfit',sans-serif}
   .cs-points p{font-size:.94rem;margin-top:4px}
 
@@ -468,17 +468,17 @@
 
   /* Case study dialog */
   .cs{border:none;padding:0;background:transparent;color:var(--text);width:min(860px,calc(100% - 24px));max-height:calc(100% - 32px);margin:auto}
-  .cs::backdrop{background:rgba(10,10,10,.75);backdrop-filter:blur(6px)}
+  .cs::backdrop{background:rgba(10,10,10,.8)}
   .cs[open]{animation:csIn .45s cubic-bezier(.2,.8,.2,1)}
   @keyframes csIn{from{opacity:0;transform:translateY(30px) scale(.98)}to{opacity:1;transform:none}}
-  .cs-in{position:relative;background:#232323;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,44px);display:flex;flex-direction:column;gap:12px}
+  .cs-in{position:relative;background:#232323;border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:clamp(22px,4vw,44px);display:flex;flex-direction:column;gap:12px}
   .cs-in h3{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:900}
   .cs-in>h4{font-family:'Outfit',sans-serif;font-size:1.1rem;color:var(--yellow);margin-top:14px}
   .cs-in>p,.cs-in>ul li,.cs-points p{color:#d6d6d6}
   .cs-in>ul{padding-left:20px;display:grid;gap:6px}
   .cs-sum{font-size:1.08rem;color:var(--muted)!important;max-width:680px}
   .cs-in .btn{align-self:flex-start;margin-top:18px}
-  .cs-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:12px;border:1px solid var(--slate);background:transparent;color:var(--text);font-size:1.1rem;cursor:pointer}
+  .cs-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:8px;border:1px solid var(--slate);background:transparent;color:var(--text);font-size:1.1rem;cursor:pointer}
   .cs-x:hover{border-color:var(--yellow);color:var(--yellow)}
   .meta{display:flex;gap:28px;flex-wrap:wrap;padding:14px 0;border-block:1px solid var(--line);margin:6px 0}
   .meta dt{font-size:.78rem;color:var(--muted)}.meta dd{font-weight:700}
@@ -517,10 +517,7 @@
   .band b{display:inline-block;margin:0 20px;color:var(--yellow);font-weight:400;opacity:.8}
   @keyframes band{to{transform:translateX(-50%)}}
 
-  /* Cursor spotlight on cards */
   .card,.pkg,.slot,.direct a{position:relative}
-  .spot::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(250,225,44,.10),transparent 45%);opacity:0;transition:opacity .3s}
-  .spot:hover::after{opacity:1}
 
   /* 3D tilt on packages */
   .grid-4{perspective:1200px}
@@ -627,7 +624,7 @@
         </article>
 
         <article class="pkg">
-          <span class="tag" style="background:var(--slate);color:#fff">Small business</span>
+          <span class="tag" style="color:var(--muted)">Small business</span>
           <h3>Website Launch</h3>
           <p class="for">For clinics, cafés, studios and shops that need enquiries.</p>
           <div class="price" data-inr="from ₹40,000" data-usd="from $1,200">from ₹40,000<small>2 weeks</small></div>
@@ -655,7 +652,7 @@
         </article>
 
         <article class="pkg">
-          <span class="tag" style="background:var(--slate);color:#fff">Ongoing</span>
+          <span class="tag" style="color:var(--muted)">Ongoing</span>
           <h3>Design Partner</h3>
           <p class="for">For teams shipping every week who need a designer on call.</p>
           <div class="price" data-inr="₹60,000/mo" data-usd="$1,800/mo">₹60,000/mo<small>~40 hours a month</small></div>
@@ -808,7 +805,7 @@
               <div class="k-opt"><b>Cash on delivery</b><span>+₹40</span></div>
               <div class="row tot"><span>Total</span><b>₹2,400</b></div>
               <span class="k-cta full">Pay ₹2,400 with UPI</span>
-              <p class="mut c">🔒 Secure payment · easy returns</p>
+              <p class="mut c">Secure payment · easy returns</p>
             </div>
           </div>
         </div>
@@ -925,7 +922,7 @@
           <div class="mobile s">
             <div class="page s-home">
               <small class="mut">Good morning</small>
-              <h5>Priya 👋</h5>
+              <h5>Priya</h5>
               <div class="s-next"><small>Next visit</small><b>Dr. Mehta · General</b><span>Today, 10:30 am · Room 2</span><div><em>Directions</em><em>Reschedule</em></div></div>
               <div class="s-quick">
                 <div><i>＋</i>Book visit</div><div><i>≡</i>Lab reports</div><div><i>℞</i>Medicines</div><div><i>♥</i>Family</div>
@@ -1157,7 +1154,7 @@
 
 <footer>
   <div class="wrap foot">
-    <p><span class="signal" aria-hidden="true"></span>© <span id="year">2026</span> U.F.O – User Friendly Only · Based in India, working worldwide</p>
+    <p>© <span id="year">2026</span> U.F.O – User Friendly Only · Based in India, working worldwide</p>
     <nav aria-label="Social">
       <a href="https://www.instagram.com/ufo.userfriendlyonly/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://x.com/agency_ufo" target="_blank" rel="noopener">X</a>
@@ -1432,16 +1429,6 @@
   } else {
     revealEls.forEach(el => el.classList.add('in'));
   }
-
-  // Spotlight that follows the cursor
-  document.querySelectorAll('.card, .pkg, .case, .direct a').forEach(el => {
-    el.classList.add('spot');
-    el.addEventListener('pointermove', e => {
-      const r = el.getBoundingClientRect();
-      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    });
-  });
 
   // 3D tilt on package cards (mouse only)
   if (fine && !calm) {
